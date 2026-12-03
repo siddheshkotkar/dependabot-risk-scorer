@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: dependabot-risk-scorer
+  config:
+    # Load local secrets from a git-ignored .env file in the working directory, if it exists.
+    # The [.properties] hint tells Spring to parse it as KEY=value lines.
+    import: optional:file:.env[.properties]
+
+server:
+  port: ${PORT:8080}
+
+github:
+  app:
+    # Filled from environment variables (or .env locally). Empty = not configured yet.
+    app-id: ${GITHUB_APP_ID:}
+    private-key-path: ${GITHUB_APP_PRIVATE_KEY_PATH:}
+    webhook-secret: ${GITHUB_WEBHOOK_SECRET:}

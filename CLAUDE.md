@@ -36,7 +36,7 @@ I need to understand and explain every part of this project in interviews. So fo
 
 | Area | Choice |
 |---|---|
-| Language / framework | Java 21, Spring Boot 3.x, Maven |
+| Language / framework | Java 21, Spring Boot 4.x (3.x lost free OSS support on 2026-06-30), Maven (via `./mvnw`) |
 | GitHub integration | GitHub App (JWT → installation token); `org.kohsuke:github-api` (hub4j) |
 | API diffing | `japicmp` (compare old vs new JAR from Maven Central) |
 | Code analysis | `JavaParser` + `JavaSymbolSolver` (library JAR on the solver classpath) |
@@ -121,9 +121,12 @@ src/main/java/<base>/
 
 ## Commands
 
-_(fill in as the project grows)_
+Requires JDK 21. On this machine the default `java` is 17, so set `JAVA_HOME` first:
 
 ```
-mvn clean verify          # build + tests
-mvn spring-boot:run       # run locally
+export JAVA_HOME=/opt/homebrew/opt/openjdk@21/libexec/openjdk.jdk/Contents/Home
+./mvnw clean verify       # build + tests (enforcer fails fast on Java < 21)
+./mvnw spring-boot:run    # run locally on :8080; reads secrets from git-ignored .env (see .env.example)
 ```
+
+Test repo (Dependabot PR source): https://github.com/siddheshkotkar/dependabot-risk-scorer-testbed — local copy in `../dependabot-risk-scorer-testbed`, Java 17.

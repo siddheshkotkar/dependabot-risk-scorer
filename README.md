@@ -35,7 +35,19 @@ Dependabot PR opened
 
 ## Tech stack
 
-Java 21 · Spring Boot 3 · Maven · hub4j github-api · japicmp · JavaParser · PostgreSQL + Flyway
+Java 21 · Spring Boot 4 · Maven · hub4j github-api · japicmp · JavaParser · PostgreSQL + Flyway
+
+## Build & run
+
+Requires **JDK 21**. No Maven install needed — use the wrapper:
+
+```bash
+./mvnw verify            # build + tests
+cp .env.example .env     # then fill in your GitHub App values
+./mvnw spring-boot:run   # starts on http://localhost:8080
+```
+
+Test repo with live Dependabot PRs: [dependabot-risk-scorer-testbed](https://github.com/siddheshkotkar/dependabot-risk-scorer-testbed)
 
 ## License
 
