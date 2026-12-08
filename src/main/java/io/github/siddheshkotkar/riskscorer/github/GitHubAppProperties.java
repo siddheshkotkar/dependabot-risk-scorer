@@ -10,8 +10,8 @@ import org.springframework.boot.context.properties.ConfigurationProperties;
  * @param privateKeyPath path to the App's private key (.pem) on disk; NEVER inside the repo
  * @param webhookSecret  shared secret used to verify the {@code X-Hub-Signature-256} header of webhooks
  *
- * <p>All values are optional at this stage so the app can start before the App is registered.
- * Week 1 adds validation once the webhook endpoint actually needs them.
+ * <p>The webhook secret is enforced by {@code WebhookSignatureVerifier} (the app refuses to start
+ * without it). App ID and key path are enforced once GitHub API calls are added.
  */
 @ConfigurationProperties(prefix = "github.app")
 public record GitHubAppProperties(
