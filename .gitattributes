@@ -1,0 +1,3 @@
+# Recorded fixtures must stay byte-for-byte identical to what GitHub returned:
+# never convert line endings in them.
+src/test/resources/fixtures/** -text

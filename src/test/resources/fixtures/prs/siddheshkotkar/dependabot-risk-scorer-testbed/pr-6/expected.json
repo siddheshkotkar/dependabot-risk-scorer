@@ -1,0 +1,18 @@
+{
+  "_about": "Hand-written correct answer for this PR (ground truth). Never generate it from the code under test.",
+  "pr": 6,
+  "analyse": false,
+  "changes": [
+    {
+      "groupId": "org.apache.maven",
+      "artifactId": "apache-maven",
+      "fromVersion": "3.9.11",
+      "toVersion": "3.10.2",
+      "versionProperty": null,
+      "declaredAs": "maven-wrapper"
+    }
+  ],
+  "securityUpdate": false,
+  "ciOnHead": "success",
+  "notes": "Not a library: the Maven Wrapper's build-tool version in .mvn/wrapper/maven-wrapper.properties (no pom.xml change). The bot should skip it."
+}

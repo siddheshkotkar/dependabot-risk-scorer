@@ -1,0 +1,18 @@
+{
+  "_about": "Hand-written correct answer for this PR (ground truth). Never generate it from the code under test.",
+  "pr": 1,
+  "analyse": true,
+  "changes": [
+    {
+      "groupId": "com.fasterxml.jackson",
+      "artifactId": "jackson-bom",
+      "fromVersion": "2.14.0",
+      "toVersion": "2.23.0",
+      "versionProperty": "jackson.version",
+      "declaredAs": "bom-import"
+    }
+  ],
+  "securityUpdate": false,
+  "ciOnHead": "success",
+  "notes": "BOM import: changes the version of every Jackson module it manages, incl. jackson-databind, which the testbed uses directly without a <version>."
+}

@@ -1,0 +1,18 @@
+{
+  "_about": "Hand-written correct answer for this PR (ground truth). Never generate it from the code under test.",
+  "pr": 4,
+  "analyse": true,
+  "changes": [
+    {
+      "groupId": "org.apache.commons",
+      "artifactId": "commons-text",
+      "fromVersion": "1.9",
+      "toVersion": "1.10.0",
+      "versionProperty": "commons-text.version",
+      "declaredAs": "dependency"
+    }
+  ],
+  "securityUpdate": true,
+  "ciOnHead": "success",
+  "notes": "Security update: 1.10.0 is the first patched version for CVE-2022-42889 (critical, 'Text4Shell')."
+}

@@ -1,0 +1,18 @@
+{
+  "_about": "Hand-written correct answer for this PR (ground truth). Never generate it from the code under test.",
+  "pr": 2,
+  "analyse": true,
+  "changes": [
+    {
+      "groupId": "org.apache.commons",
+      "artifactId": "commons-text",
+      "fromVersion": "1.9",
+      "toVersion": "1.15.0",
+      "versionProperty": "commons-text.version",
+      "declaredAs": "dependency"
+    }
+  ],
+  "securityUpdate": false,
+  "ciOnHead": "success",
+  "notes": "Version update to latest. Its security twin is #4 (minimum fix for CVE-2022-42889)."
+}

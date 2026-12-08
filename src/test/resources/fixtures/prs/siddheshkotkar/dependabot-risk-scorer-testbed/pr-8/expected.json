@@ -1,0 +1,26 @@
+{
+  "_about": "Hand-written correct answer for this PR (ground truth). Never generate it from the code under test.",
+  "pr": 8,
+  "analyse": true,
+  "changes": [
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-dependencies",
+      "fromVersion": "3.0.13",
+      "toVersion": "4.2.0",
+      "versionProperty": "spring-boot.version",
+      "declaredAs": "bom-import"
+    },
+    {
+      "groupId": "org.springframework.boot",
+      "artifactId": "spring-boot-maven-plugin",
+      "fromVersion": "3.0.13",
+      "toVersion": "4.2.0",
+      "versionProperty": "spring-boot.version",
+      "declaredAs": "build-plugin"
+    }
+  ],
+  "securityUpdate": false,
+  "ciOnHead": "failure",
+  "notes": "Title names only the property 'spring-boot.version', which drives both the Spring Boot BOM import and the Maven plugin. Major upgrade; CI fails on it (real breaking change)."
+}

@@ -1,0 +1,18 @@
+{
+  "_about": "Hand-written correct answer for this PR (ground truth). Never generate it from the code under test.",
+  "pr": 5,
+  "analyse": true,
+  "changes": [
+    {
+      "groupId": "com.google.guava",
+      "artifactId": "guava",
+      "fromVersion": "31.1-jre",
+      "toVersion": "33.7.2-jre",
+      "versionProperty": "guava.version",
+      "declaredAs": "dependency"
+    }
+  ],
+  "securityUpdate": true,
+  "ciOnHead": "success",
+  "notes": "Security update: 33.7.2 is the first patched version for CVE-2026-102554 (high). Version-update twin: #9."
+}
